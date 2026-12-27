@@ -1,68 +1,114 @@
-# Hey, I'm Joshika Parijat 👋
+<!-- Profile README for @joshika2501 -->
 
-### AI/ML Engineer | Building Intelligent Systems | Exploring Agentic AI
+<div align="center">
 
-I enjoy turning complex problems into practical engineering solutions through machine learning, deep learning, and AI-powered applications.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17152B,45:4B1F3F,100:7A2948&height=190&section=header&text=Joshika%20Parijat&fontSize=46&fontColor=F8F5F7&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Building%20Intelligent%20Systems&descAlignY=59&descSize=16" width="100%" alt="Joshika Parijat profile banner" />
 
-Currently exploring **LLMs, RAG systems, multi-agent architectures, and intelligent automation**.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1100&color=C58AA6&center=true&vCenter=true&width=650&lines=Machine+Learning+%7C+Deep+Learning;LLMs+%2C+RAG+%26+Agentic+Systems;Turning+ideas+into+working+software" alt="Typing animation" />
+</a>
 
----
+<p>
+  <a href="https://github.com/joshika2501?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20repositories-242038?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+  <a href="https://github.com/joshika2501"><img src="https://komarev.com/ghpvc/?username=joshika2501&style=for-the-badge&color=7A2948&label=PROFILE+VIEWS" alt="Profile views" /></a>
+</p>
 
-### What I'm Working With
+</div>
 
-**Languages & Core Engineering**
+## About
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+I'm an engineering student focused on **AI/ML and software development**. I enjoy building systems that connect machine learning research with practical applications—from intelligent opportunity discovery to computer vision and predictive modelling.
 
-**AI, ML & Data**
+- Exploring **LLMs, retrieval-augmented generation (RAG), and multi-agent systems**.
+- Interested in **machine learning, deep learning, NLP, and computer vision**.
+- Building end-to-end applications and learning to make them reliable, testable, and deployable.
+- Currently sharpening my foundations in **data structures, algorithms, and software engineering**.
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-8A2BE2?style=flat-square)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-6A5ACD?style=flat-square)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+## Tech I Work With
 
-**LLMs & Backend**
+<div align="center">
 
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-222222?style=flat-square)
+**Languages**
 
-**Tools & Cloud**
+<img src="https://skillicons.dev/icons?i=python,java,c,js,ts&theme=dark" alt="Python, Java, C, JavaScript and TypeScript" />
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+**AI / Data**
 
----
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" alt="PyTorch, TensorFlow and OpenCV" />
 
-### Featured Projects
+**Backend / Cloud / Developer Tools**
 
-| Project | What it explores |
-|---|---|
-| [Pink in Tech](https://github.com/joshika2501/Pink-in-Tech) | AI-powered opportunity discovery and career intelligence |
-| [AegisSight](https://github.com/joshika2501/AegisEye) | Computer vision, surveillance analytics and intelligent monitoring |
-| [AI Debris Tracking](https://github.com/joshika2501/ai-debris-tracking) | ML-based space debris tracking and collision risk prediction |
-| [RULL-OPT](https://github.com/joshika2501/RULL-OPT) | Research on survivability-aware UAV mission optimization |
+<img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,docker,aws,git,github,postgres&theme=dark" alt="FastAPI, React, Next.js, Docker, AWS, Git, GitHub and PostgreSQL" />
 
----
+</div>
 
-### GitHub Activity
+Also working with: **scikit-learn, Pandas, NumPy, LangGraph, FAISS, and REST APIs**.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=joshika2501&show_icons=true&theme=tokyonight&hide_border=true)
+## Selected Work
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=joshika2501&layout=compact&theme=tokyonight&hide_border=true)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=joshika2501&theme=tokyonight&hide_border=true)
+### [Pink in Tech](https://github.com/joshika2501/Pink-in-Tech)
 
----
+AI-powered opportunity discovery and career intelligence. Focuses on helping users discover, assess, and organize relevant technology opportunities.
 
-### Let's Connect
+**Focus:** Multi-agent workflows · Atlassian Forge · React · Opportunity intelligence
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joshika2501)
+</td>
+<td width="50%" valign="top">
 
-*Always learning. Always building. Always curious.*
+### [AegisSight](https://github.com/joshika2501/AegisEye)
+
+A computer-vision project with an operator dashboard and backend integration for structured detection and monitoring workflows.
+
+**Focus:** Computer vision · Object detection · React · Spring Boot · Python
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [AI Debris Tracking](https://github.com/joshika2501/ai-debris-tracking)
+
+Explores satellite and space-debris tracking, orbital data processing, and machine-learning-based collision-risk prediction.
+
+**Focus:** Machine learning · Orbital data · Python · Prediction
+
+</td>
+<td width="50%" valign="top">
+
+### [Vayunet](https://github.com/joshika2501/Vayunet)
+
+An engineering project in my portfolio. Visit the repository for its current implementation and documentation.
+
+**Focus:** Software development · Applied engineering
+
+</td>
+</tr>
+</table>
+
+## GitHub at a Glance
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=joshika2501&show_icons=true&hide_border=true&bg_color=17152B&title_color=C58AA6&icon_color=C58AA6&text_color=E8E3EA&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshika2501&layout=compact&hide_border=true&bg_color=17152B&title_color=C58AA6&text_color=E8E3EA" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=joshika2501&hide_border=true&background=17152B&ring=C58AA6&fire=C58AA6&currStreakLabel=E8E3EA&sideLabels=E8E3EA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAA3B2" alt="GitHub contribution streak" />
+
+</div>
+
+## Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/joshika2501"><img src="https://img.shields.io/badge/GitHub-17152B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/"><img src="https://img.shields.io/badge/LinkedIn-17152B?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+
+<br/>
+
+*Curious by nature. Engineer by practice. Always building.*
+
+</div>
