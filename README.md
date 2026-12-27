@@ -93,10 +93,18 @@ An AI-powered environmental intelligence platform connecting environmental data,
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=joshika2501&show_icons=true&hide_border=true&bg_color=17152B&title_color=C58AA6&icon_color=C58AA6&text_color=E8E3EA&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshika2501&layout=compact&hide_border=true&bg_color=17152B&title_color=C58AA6&text_color=E8E3EA" alt="Most used languages" />
+<a href="https://github.com/joshika2501">
+  <img width="49%" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=joshika2501&show_icons=true&hide_border=true&bg_color=17152B&title_color=C58AA6&icon_color=C58AA6&text_color=E8E3EA&rank_icon=github" alt="GitHub statistics" />
+</a>
+<a href="https://github.com/joshika2501">
+  <img width="49%" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=joshika2501&layout=compact&hide_border=true&bg_color=17152B&title_color=C58AA6&text_color=E8E3EA&langs_count=8" alt="Most used programming languages" />
+</a>
 
-<img src="https://streak-stats.demolab.com?user=joshika2501&hide_border=true&background=17152B&ring=C58AA6&fire=C58AA6&currStreakLabel=E8E3EA&sideLabels=E8E3EA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAA3B2" alt="GitHub contribution streak" />
+<br/>
+
+<a href="https://github.com/joshika2501">
+  <img width="72%" src="https://streak-stats.demolab.com?user=joshika2501&hide_border=true&background=17152B&ring=C58AA6&fire=C58AA6&currStreakLabel=E8E3EA&sideLabels=E8E3EA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAA3B2" alt="GitHub contribution streak" />
+</a>
 
 </div>
 
@@ -104,9 +112,9 @@ An AI-powered environmental intelligence platform connecting environmental data,
 
 <div align="center">
 
-<a href="https://github.com/joshika2501"><img src="https://img.shields.io/badge/GitHub-17152B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://github.com/joshika2501?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20work-17152B?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work" /></a>
 
-<br/>
+<br/><br/>
 
 *Curious by nature. Engineer by practice. Always building.*
 
