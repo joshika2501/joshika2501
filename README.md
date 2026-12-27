@@ -94,10 +94,10 @@ An AI-powered environmental intelligence platform connecting environmental data,
 <div align="center">
 
 <a href="https://github.com/joshika2501">
-  <img width="49%" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=joshika2501&show_icons=true&hide_border=true&bg_color=17152B&title_color=C58AA6&icon_color=C58AA6&text_color=E8E3EA&rank_icon=github" alt="GitHub statistics" />
+  <img width="49%" src="./profile/stats.svg" alt="GitHub statistics" />
 </a>
 <a href="https://github.com/joshika2501">
-  <img width="49%" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=joshika2501&layout=compact&hide_border=true&bg_color=17152B&title_color=C58AA6&text_color=E8E3EA&langs_count=8" alt="Most used programming languages" />
+  <img width="49%" src="./profile/top-langs.svg" alt="Most used programming languages" />
 </a>
 
 <br/>
