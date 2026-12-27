@@ -4,13 +4,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:17152B,45:4B1F3F,100:7A2948&height=190&section=header&text=Joshika%20Parijat&fontSize=46&fontColor=F8F5F7&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Building%20Intelligent%20Systems&descAlignY=59&descSize=16" width="100%" alt="Joshika Parijat profile banner" />
 
-<a href="https://git.io/typing-svg">
+<a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1100&color=C58AA6&center=true&vCenter=true&width=650&lines=Machine+Learning+%7C+Deep+Learning;LLMs+%2C+RAG+%26+Agentic+Systems;Turning+ideas+into+working+software" alt="Typing animation" />
 </a>
 
 <p>
   <a href="https://github.com/joshika2501?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20repositories-242038?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
-  <a href="https://github.com/joshika2501"><img src="https://komarev.com/ghpvc/?username=joshika2501&style=for-the-badge&color=7A2948&label=PROFILE+VIEWS" alt="Profile views" /></a>
+  <img src="https://komarev.com/ghpvc/?username=joshika2501&style=for-the-badge&color=7A2948&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 </div>
@@ -81,9 +81,9 @@ Explores satellite and space-debris tracking, orbital data processing, and machi
 
 ### [Vayunet](https://github.com/joshika2501/Vayunet)
 
-An engineering project in my portfolio. Visit the repository for its current implementation and documentation.
+An AI-powered environmental intelligence platform connecting environmental data, geospatial exploration, citizen reports, and predictive insights.
 
-**Focus:** Software development · Applied engineering
+**Focus:** Environmental intelligence · React · FastAPI · Gemini · Google Cloud
 
 </td>
 </tr>
@@ -105,7 +105,6 @@ An engineering project in my portfolio. Visit the repository for its current imp
 <div align="center">
 
 <a href="https://github.com/joshika2501"><img src="https://img.shields.io/badge/GitHub-17152B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/"><img src="https://img.shields.io/badge/LinkedIn-17152B?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
 
 <br/>
 
